@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Stories Behind the Art</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+  :root {
+    --wall: oklch(0.15 0.01 160);
+    --wall-deep: oklch(0.10 0.015 160);
+    --wall-biblical: oklch(0.14 0.015 30);
+    --wall-myth: oklch(0.14 0.012 260);
+    --gold: oklch(0.72 0.12 80);
+    --gold-light: oklch(0.82 0.10 80);
+    --gold-dark: oklch(0.52 0.10 75);
+    --gold-shadow: oklch(0.35 0.08 70);
+    --cream: oklch(0.93 0.015 85);
+    --cream-dark: oklch(0.85 0.02 80);
+    --text: oklch(0.20 0.01 80);
+    --text-light: oklch(0.92 0.01 80);
+    --text-muted: oklch(0.65 0.02 80);
+    --spot: oklch(0.98 0.04 85);
+    --accent: oklch(0.55 0.08 30);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--wall);
+    color: var(--text-light);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-optical-sizing: auto;
+    font-size: clamp(15px, 1.1vw, 18px);
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  /* ═══════════════ ENTRANCE HALL ═══════════════ */
+
+  .entrance {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 40%, oklch(0.22 0.015 160 / 0.8), transparent),
+      var(--wall-deep);
+    padding: 2rem;
+  }
+
+  .entrance::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+  .entrance-ornament {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 2.5rem;
+    position: relative;
+  }
+  .entrance-ornament::before {
+    content: '◆';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--gold);
+    font-size: 10px;
+    background: var(--wall-deep);
+    padding: 0 8px;
+  }
+
+  .entrance h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    text-shadow: 0 2px 20px oklch(0.72 0.12 80 / 0.15);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+
+  .entrance .subtitle {
+    font-family: 'Source Serif 4', serif;
+    font-style: italic;
+    font-size: clamp(1rem, 1.8vw, 1.35rem);
+    color: var(--text-muted);
+    max-width: 40ch;
+    margin: 0 auto 3rem;
+    font-weight: 300;
+  }
+
+  .entrance-nav {
+    display: flex;
+    gap: 3rem;
+    margin-top: 1rem;
+  }
+  .entrance-nav a {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border: 1px solid var(--gold-dark);
+    transition: all 0.4s ease;
+    position: relative;
+  }
+  .entrance-nav a:hover {
+    background: oklch(0.72 0.12 80 / 0.08);
+    border-color: var(--gold);
+    box-shadow: 0 0 30px oklch(0.72 0.12 80 / 0.1);
+  }
+
+  /* ═══════════════ GALLERY ROOMS ═══════════════ */
+
+  .room {
+    padding: 5rem 2rem 6rem;
+    position: relative;
+  }
+
+  .room::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.65' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    opacity: 0.4;
+  }
+
+  .room--biblical { background: var(--wall-biblical); }
+  .room--myth { background: var(--wall-myth); }
+  .room--intro { background: var(--wall-deep); }
+  .room--coda { background: var(--wall); }
+
+  .room-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .room-number {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .room-header h2 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: clamp(1.6rem, 3.5vw, 3rem);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  .room-header-line {
+    width: 60px;
+    height: 1px;
+    background: var(--gold-dark);
+    margin: 1.5rem auto 0;
+  }
+
+  /* ═══════════════ INTRODUCTION TEXT ═══════════════ */
+
+  .intro-text {
+    max-width: 680px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    color: oklch(0.78 0.015 80);
+    font-size: 1.05em;
+    line-height: 1.85;
+  }
+  .intro-text p { margin-bottom: 1.4em; }
+  .intro-text em { color: var(--gold); font-style: italic; }
+
+  /* ═══════════════ PICTURE FRAMES ═══════════════ */
+
+  .gallery-wall {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    gap: 4rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .frame-container {
+    position: relative;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .frame-container.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .frame {
+    position: relative;
+    background: var(--cream);
+    color: var(--text);
+    padding: clamp(2rem, 4vw, 3.5rem);
+    /* Outer gold border */
+    border: 3px solid var(--gold);
+    /* Inner shadow to simulate depth */
+    box-shadow:
+      inset 0 0 0 1px var(--gold-dark),
+      inset 0 0 0 8px oklch(0.88 0.02 80),
+      inset 0 0 0 9px var(--gold-dark),
+      inset 0 0 0 14px oklch(0.80 0.04 80),
+      inset 0 0 0 15px var(--gold),
+      /* outer frame depth */
+      4px 4px 0 0 var(--gold-shadow),
+      8px 8px 0 0 oklch(0.25 0.02 70),
+      /* spotlight glow */
+      0 -40px 80px -20px oklch(0.95 0.03 85 / 0.12),
+      0 20px 60px -10px oklch(0 0 0 / 0.4);
+  }
+
+  /* Corner ornaments */
+  .frame::before,
+  .frame::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--gold);
+    pointer-events: none;
+    z-index: 2;
+  }
+  .frame::before { top: 18px; left: 18px; border-right: none; border-bottom: none; }
+  .frame::after { top: 18px; right: 18px; border-left: none; border-bottom: none; }
+
+  .frame-bottom-ornaments {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .frame-bottom-ornaments::before,
+  .frame-bottom-ornaments::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--gold);
+  }
+  .frame-bottom-ornaments::before { left: 18px; border-right: none; border-top: none; }
+  .frame-bottom-ornaments::after { right: 18px; border-left: none; border-top: none; }
+
+  /* Spotlight effect above frame */
+  .spotlight {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background: oklch(0.85 0.03 85);
+    border-radius: 50%;
+    box-shadow:
+      0 0 8px 2px oklch(0.90 0.03 85 / 0.6),
+      0 30px 60px 20px oklch(0.95 0.04 85 / 0.06);
+  }
+
+  .frame-title {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    color: var(--text);
+    letter-spacing: 0.04em;
+    margin-bottom: 0.3rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid oklch(0.80 0.03 80);
+  }
+
+  .frame-meta {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 1.2rem;
+    display: block;
+  }
+
+  .frame p {
+    margin-bottom: 1em;
+    color: oklch(0.30 0.01 80);
+    line-height: 1.8;
+  }
+  .frame p:last-of-type { margin-bottom: 0; }
+
+  .frame em {
+    font-style: italic;
+    color: oklch(0.35 0.04 30);
+  }
+
+  .frame .look-for {
+    margin-top: 1.2em;
+    padding-top: 1em;
+    border-top: 1px solid oklch(0.85 0.02 80);
+    font-size: 0.9em;
+    color: oklch(0.45 0.02 80);
+    font-style: italic;
+  }
+
+  /* ═══════════════ HANGING WIRE ═══════════════ */
+
+  .hanging-wire {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 28px;
+    overflow: visible;
+    z-index: 0;
+  }
+  .hanging-wire svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  /* ═══════════════ DIVIDER BETWEEN WINGS ═══════════════ */
+
+  .wing-divider {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: var(--wall-deep);
+    position: relative;
+  }
+  .wing-divider::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.65' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .wing-divider-inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .wing-divider .ornament-line {
+    width: 200px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+    margin: 0 auto;
+    position: relative;
+  }
+  .wing-divider .ornament-line::before {
+    content: '✦';
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--gold);
+    font-size: 14px;
+    background: var(--wall-deep);
+    padding: 0 12px;
+  }
+
+  /* ═══════════════ OVID INTRO ═══════════════ */
+
+  .ovid-intro {
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  .ovid-intro p {
+    color: oklch(0.75 0.015 260);
+    margin-bottom: 1.2em;
+    font-size: 1.02em;
+    line-height: 1.85;
+  }
+  .ovid-intro em { color: oklch(0.75 0.07 260); }
+
+  /* ═══════════════ CODA ═══════════════ */
+
+  .coda-text {
+    max-width: 680px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    color: oklch(0.75 0.015 80);
+    font-size: 1.02em;
+    line-height: 1.85;
+  }
+  .coda-text p { margin-bottom: 1.4em; }
+  .coda-text em { color: var(--gold); }
+
+  /* ═══════════════ FOOTER ═══════════════ */
+
+  .gallery-footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: oklch(0.08 0.01 160);
+    position: relative;
+    z-index: 1;
+  }
+  .gallery-footer p {
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: oklch(0.40 0.015 80);
+  }
+
+  /* ═══════════════ BENCH (decorative) ═══════════════ */
+
+  .bench {
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(180deg, oklch(0.45 0.04 60), oklch(0.35 0.04 60));
+    margin: 3rem auto 0;
+    border-radius: 1px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 2px 6px oklch(0 0 0 / 0.3);
+  }
+  .bench::before, .bench::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    width: 4px;
+    height: 8px;
+    background: oklch(0.35 0.04 60);
+  }
+  .bench::before { left: 15px; }
+  .bench::after { right: 15px; }
+
+  /* ═══════════════ SIDE NAV ═══════════════ */
+
+  .gallery-nav {
+    position: fixed;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .gallery-nav a {
+    display: block;
+    width: 8px;
+    height: 8px;
+    border: 1px solid var(--gold-dark);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  .gallery-nav a:hover,
+  .gallery-nav a.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    box-shadow: 0 0 10px oklch(0.72 0.12 80 / 0.3);
+  }
+  .gallery-nav a .nav-label {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    font-family: 'Cinzel', serif;
+    font-size: 0.55rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+  }
+  .gallery-nav a:hover .nav-label { opacity: 1; }
+
+  /* ═══════════════ RESPONSIVE ═══════════════ */
+
+  @media (max-width: 768px) {
+    .frame {
+      padding: clamp(1.5rem, 3vw, 2.5rem);
+      box-shadow:
+        inset 0 0 0 1px var(--gold-dark),
+        inset 0 0 0 5px oklch(0.88 0.02 80),
+        inset 0 0 0 6px var(--gold-dark),
+        inset 0 0 0 9px oklch(0.80 0.04 80),
+        inset 0 0 0 10px var(--gold),
+        3px 3px 0 0 var(--gold-shadow),
+        0 -20px 50px -10px oklch(0.95 0.03 85 / 0.08),
+        0 15px 40px -5px oklch(0 0 0 / 0.3);
+    }
+    .frame::before { top: 12px; left: 12px; width: 16px; height: 16px; }
+    .frame::after { top: 12px; right: 12px; width: 16px; height: 16px; }
+    .frame-bottom-ornaments::before { left: 12px; width: 16px; height: 16px; }
+    .frame-bottom-ornaments::after { right: 12px; width: 16px; height: 16px; }
+    .entrance-nav { flex-direction: column; gap: 1rem; }
+    .gallery-nav { display: none; }
+    .room { padding: 3rem 1rem 4rem; }
+  }
+
+  /* ═══════════════ SCROLL ANIMATIONS ═══════════════ */
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .entrance h1, .entrance .subtitle, .entrance-ornament, .entrance-nav {
+    animation: fadeInUp 1s ease both;
+  }
+  .entrance-ornament { animation-delay: 0.2s; }
+  .entrance h1 { animation-delay: 0.5s; }
+  .entrance .subtitle { animation-delay: 0.8s; }
+  .entrance-nav { animation-delay: 1.1s; }
+
+</style>
+</head>
+<body>
+
+<!-- Side Navigation -->
+<nav class="gallery-nav" id="galleryNav">
+  <a href="#entrance"><span class="nav-label">Entrance</span></a>
+  <a href="#why"><span class="nav-label">Why This Matters</span></a>
+  <a href="#biblical"><span class="nav-label">The Bible</span></a>
+  <a href="#mythological"><span class="nav-label">The Myths</span></a>
+  <a href="#coda"><span class="nav-label">Coda</span></a>
+</nav>
+
+<!-- ═══════════════ ENTRANCE HALL ═══════════════ -->
+<section class="entrance" id="entrance">
+  <div class="entrance-ornament"></div>
+  <h1>The Stories<br>Behind the Art</h1>
+  <p class="subtitle">A gallery of the biblical and mythological narratives every art lover should know</p>
+  <div class="entrance-nav">
+    <a href="#biblical">The Bible</a>
+    <a href="#mythological">The Myths</a>
+  </div>
+</section>
+
+<!-- ═══════════════ ROOM 1: WHY THIS MATTERS ═══════════════ -->
+<section class="room room--intro" id="why">
+  <div class="room-header">
+    <span class="room-number">Room I</span>
+    <h2>Why This Matters</h2>
+    <div class="room-header-line"></div>
+  </div>
+  <div class="intro-text">
+    <p>Walk into any major museum in Europe and you will spend most of your time looking at paintings you cannot fully understand without knowing about forty or fifty stories. Half come from the Bible. The other half come from Greek and Roman mythology, mostly filtered through one book: Ovid's <em>Metamorphoses</em>, a Roman poem from the first century that became the single most illustrated literary work in the history of European art.</p>
+    <p>This isn't trivia. It's the difference between seeing a beautiful painting of a woman holding a severed head and knowing <em>why</em> she's holding it, what it meant to the people who commissioned it, and why three different painters across two centuries chose the same moment to paint.</p>
+    <p>Most of these stories were common knowledge for centuries. An educated person in 1600 would have recognised every scene listed here the way we recognise a movie poster. That shared visual vocabulary has largely disappeared. A PhD student in medieval art once saw Caravaggio's <em>Conversion of Saint Paul</em> and asked a colleague, "Who's this?" The colleague started talking about chiaroscuro. Neither of them could name the story.</p>
+  </div>
+  <div class="bench"></div>
+</section>
+
+<!-- ═══════════════ ROOM 2: BIBLICAL STORIES ═══════════════ -->
+<section class="room room--biblical" id="biblical">
+  <div class="room-header">
+    <span class="room-number">Room II &mdash; The Sacred Wing</span>
+    <h2>The Bible</h2>
+    <div class="room-header-line"></div>
+  </div>
+
+  <div class="gallery-wall">
+
+    <!-- CREATION -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Creation of Adam and Eve</h3>
+        <span class="frame-meta">Genesis 1&ndash;2 &bull; Sistine Chapel, Cranach, D&uuml;rer</span>
+        <p>The Book of Genesis opens with God creating the world in six days and resting on the seventh. On the sixth day, he creates Adam from dust and breathes life into him. Eve comes later, fashioned from Adam's rib.</p>
+        <p>Michelangelo's version on the Sistine Chapel ceiling (1508&ndash;1512) is the image most people picture when they hear "religious art." The near-touching fingers of God and Adam have been parodied, referenced, and reproduced so many times that they barely need context anymore. Lucas Cranach the Elder painted Adam and Eve repeatedly. D&uuml;rer engraved them. The subject gave artists permission to paint the nude human body in a religious context, which was useful when the Church was your main client.</p>
+        <p class="look-for">What to look for: the moment of first contact between God and man, the Garden of Eden as paradise, and the serpent coiled around the Tree of Knowledge.</p>
+      </div>
+    </div>
+
+    <!-- FALL -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Fall &amp; the Expulsion from Eden</h3>
+        <span class="frame-meta">Genesis 3 &bull; Masaccio, Rubens, Brueghel</span>
+        <p>Eve eats the forbidden fruit. Adam follows. God expels them from the Garden. This is where everything goes wrong. Humanity loses paradise, and the rest of the Bible is about what happens after.</p>
+        <p>Masaccio's <em>Expulsion from the Garden of Eden</em> (c. 1425) in the Brancacci Chapel is one of the first paintings in Western art to show genuine human anguish. Eve's mouth is open in a wail. Adam covers his face. It was radical for its time, showing biblical figures as real people feeling real pain. Rubens and Jan Brueghel the Elder later painted the Garden of Eden itself as a lush, almost impossibly fertile landscape, filling the frame with animals and fruit.</p>
+      </div>
+    </div>
+
+    <!-- FLOOD -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Flood and Noah's Ark</h3>
+        <span class="frame-meta">Genesis 6&ndash;9 &bull; Michelangelo, Medieval traditions</span>
+        <p>God, disgusted by human wickedness, sends a flood to destroy the earth. Noah, the one righteous man, builds an ark and saves his family along with two of every animal.</p>
+        <p>Michelangelo painted the Flood on the Sistine ceiling. It's a chaotic scene: people clinging to rocks, climbing over each other, drowning. It's not the cute ark-with-animals version. It's a picture of mass death. Other artists, particularly in the medieval and Northern Renaissance traditions, focused on the ark itself, the animals boarding two by two, and the dove returning with an olive branch.</p>
+      </div>
+    </div>
+
+    <!-- ABRAHAM AND ISAAC -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Abraham and Isaac</h3>
+        <span class="frame-meta">Genesis 22 &bull; Ghiberti, Brunelleschi, Caravaggio, Rembrandt</span>
+        <p>God tests Abraham's faith by commanding him to sacrifice his only son, Isaac. Abraham obeys, binds Isaac on an altar, and raises his knife. At the last moment, an angel intervenes, and a ram appears to be sacrificed instead.</p>
+        <p>This story produced a competition that art history professors still love to teach about. In 1401, Lorenzo Ghiberti and Filippo Brunelleschi both submitted bronze relief panels of this scene for the doors of the Florence Baptistery. Ghiberti won. Two centuries later, Caravaggio painted the scene (1603) with his trademark realism: Isaac's face is contorted in terror, Abraham grips him with one hand and holds the knife with the other, and the angel physically stops the blade.</p>
+        <p>Rembrandt painted it too, emphasising the psychological weight on Abraham rather than the physical violence.</p>
+      </div>
+    </div>
+
+    <!-- MOSES -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Moses and the Exodus</h3>
+        <span class="frame-meta">Exodus &bull; Michelangelo, Rembrandt, Poussin</span>
+        <p>Moses leads the Israelites out of slavery in Egypt. God parts the Red Sea. Moses receives the Ten Commandments on Mount Sinai. He comes down from the mountain to find the people worshipping a golden calf.</p>
+        <p>Moses appears everywhere in art. Michelangelo's marble sculpture of Moses (c. 1513&ndash;1515) sits in the church of San Pietro in Vincoli in Rome. It famously shows Moses with horns, a result of a Latin mistranslation of the Hebrew word for "rays of light." Rembrandt painted Moses smashing the tablets. Poussin painted the crossing of the Red Sea as a massive crowd scene with the waters closing over the Egyptian army.</p>
+      </div>
+    </div>
+
+    <!-- DAVID AND GOLIATH -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">David and Goliath</h3>
+        <span class="frame-meta">1 Samuel 17 &bull; Donatello, Michelangelo, Caravaggio, Bernini</span>
+        <p>A young shepherd boy kills a giant Philistine warrior with a sling and a stone, then beheads him. David later becomes king of Israel.</p>
+        <p>This one is everywhere. Donatello's bronze David (c. 1440s) was the first free-standing nude male sculpture since antiquity. Michelangelo's marble David (1501&ndash;1504) shows the moment before the fight, not after. Caravaggio painted David holding Goliath's severed head (c. 1610), and Goliath's face is Caravaggio's own self-portrait. Bernini sculpted David mid-throw, his face twisted with effort. Same story, four completely different sculptures. That's the thing about David and Goliath: it's flexible enough to carry whatever the artist needs it to carry.</p>
+      </div>
+    </div>
+
+    <!-- JUDITH -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Judith and Holofernes</h3>
+        <span class="frame-meta">Book of Judith &bull; Artemisia Gentileschi, Allori, Botticelli</span>
+        <p>A beautiful Jewish widow named Judith seduces the Assyrian general Holofernes, gets him drunk, and then beheads him with his own sword, saving her city from siege.</p>
+        <p>This story became a favourite during the Baroque period, particularly for its potential to show female agency and extreme violence in the same frame. Artemisia Gentileschi's version (c. 1620) is the most visceral: Judith and her maidservant lean into the work of sawing through Holofernes' neck, blood spraying across the white sheets. It's physically effortful. It's nothing like the daintier versions by Cristofano Allori or Botticelli. Gentileschi, who had survived sexual assault, brought something personal to the scene that other painters did not.</p>
+      </div>
+    </div>
+
+    <!-- ANNUNCIATION -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Annunciation</h3>
+        <span class="frame-meta">Luke 1:26&ndash;38 &bull; Fra Angelico, Leonardo, Botticelli, Caravaggio</span>
+        <p>The angel Gabriel appears to the Virgin Mary and tells her she will conceive and bear the Son of God. Mary accepts.</p>
+        <p>You will see this scene in every major gallery you ever walk into. Fra Angelico, Leonardo da Vinci, Botticelli, Caravaggio, and dozens of others painted it. The composition is usually the same: the angel on the left, Mary on the right, often with a lily (symbol of purity) between them. What changes is tone. Fra Angelico's version (c. 1440s) is gentle, luminous, set under a loggia. Caravaggio's version is dramatic, the angel bursting in with physical force.</p>
+        <p class="look-for">Look for the lily, the book Mary was reading, and her hand gesture, which typically signals either surprise, acceptance, or both.</p>
+      </div>
+    </div>
+
+    <!-- NATIVITY -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Nativity</h3>
+        <span class="frame-meta">Luke 2, Matthew 2 &bull; Giotto, Botticelli, de La Tour, Bruegel</span>
+        <p>Jesus is born in a stable in Bethlehem, attended by Mary, Joseph, shepherds, and later the Magi (three wise men who follow a star from the East).</p>
+        <p>The nativity gave artists two scenes in one. The birth itself, usually set in a dark stable with a glowing infant, appears in paintings by Giotto, Botticelli, and Georges de La Tour. The Adoration of the Magi, where the three kings present gifts of gold, frankincense, and myrrh, gave artists an excuse to paint elaborate costumes, exotic animals, and lavish courts. Gentile da Fabriano's <em>Adoration of the Magi</em> (1423) is a gold-drenched procession. Bruegel the Elder moved the whole scene to a Flemish village in winter.</p>
+      </div>
+    </div>
+
+    <!-- MASSACRE -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Massacre of the Innocents</h3>
+        <span class="frame-meta">Matthew 2:16&ndash;18 &bull; Bruegel, Poussin, Rubens</span>
+        <p>King Herod, hearing that a new "King of the Jews" has been born, orders the killing of all male infants in Bethlehem. Joseph and Mary flee to Egypt with the baby Jesus.</p>
+        <p>This is a hard subject, and artists did not soften it. Bruegel the Elder (c. 1565&ndash;67) set it in a snowy Northern European village, making the violence feel immediate and local. Poussin (1625&ndash;32) reduced it to a single soldier crushing an infant underfoot while tearing the mother away by her hair. Rubens painted a version that is almost unwatchable in its energy and horror.</p>
+      </div>
+    </div>
+
+    <!-- BAPTISM -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Baptism of Christ</h3>
+        <span class="frame-meta">Matthew 3:13&ndash;17 &bull; Piero della Francesca, Verrocchio, Leonardo</span>
+        <p>John the Baptist baptises Jesus in the River Jordan. The heavens open, the Holy Spirit descends as a dove, and God's voice declares Jesus his son.</p>
+        <p>Piero della Francesca's version (c. 1448&ndash;1450) is eerily calm, almost geometric in its balance. Verrocchio painted another version with his young apprentice, Leonardo da Vinci, who painted one of the angels. According to Vasari, Verrocchio was so impressed by Leonardo's angel that he put down his brushes and never painted again. Whether or not that's true, it's a good story.</p>
+      </div>
+    </div>
+
+    <!-- LAST SUPPER -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Last Supper</h3>
+        <span class="frame-meta">Matthew 26 &bull; Leonardo da Vinci, Tintoretto, Dal&iacute;</span>
+        <p>Jesus shares a final meal with his twelve apostles in Jerusalem, telling them that one of them will betray him. He breaks bread and shares wine, establishing the ritual of the Eucharist.</p>
+        <p>Leonardo da Vinci's fresco in Santa Maria delle Grazie, Milan (1495&ndash;98) is the version everyone knows. He chose the moment just after Jesus says someone will betray him, freezing the shock on each apostle's face. Each reacts differently: surprise, denial, anger, confusion. Judas, clutching his bag of silver, recoils. The painting is now badly deteriorated but remains a painting that art students have been dissecting ever since.</p>
+        <p>Tintoretto painted a very different Last Supper (1592&ndash;94) for San Giorgio Maggiore in Venice, filling the scene with servants, smoke, and supernatural light. The scene never stopped being relevant because the Eucharist never stopped being central to Christian worship.</p>
+      </div>
+    </div>
+
+    <!-- CRUCIFIXION -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Crucifixion &amp; Piet&agrave;</h3>
+        <span class="frame-meta">The Gospels &bull; Gr&uuml;newald, Giotto, Vel&aacute;zquez, Michelangelo</span>
+        <p>Jesus is arrested, tried, and crucified on a hill outside Jerusalem. He dies. His body is taken down from the cross.</p>
+        <p>This is the big one. The image that defines Christianity visually. It's on every church wall, every altarpiece, every rosary. Gr&uuml;newald's Isenheim Altarpiece (c. 1512&ndash;1516) is the most physically brutal: Christ's body is pocked with sores and contorted in agony. It was painted for a monastery that cared for plague victims. Giotto's Crucifix in the Arena Chapel introduced human weight and sorrow into a tradition that had been flat and symbolic. Vel&aacute;zquez painted Christ on the cross with a stark simplicity that feels modern.</p>
+        <p>The Piet&agrave;, showing Mary holding the dead body of her son, reaches its peak in Michelangelo's marble sculpture (1498&ndash;1499) in St. Peter's Basilica. Mary is impossibly young, her face calm despite the dead man draped across her lap. It's the only work Michelangelo ever signed.</p>
+      </div>
+    </div>
+
+    <!-- RESURRECTION -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Resurrection</h3>
+        <span class="frame-meta">The Gospels &bull; Piero della Francesca, El Greco</span>
+        <p>Jesus rises from the dead on the third day, appearing first to Mary Magdalene and then to his disciples.</p>
+        <p>Piero della Francesca's Resurrection (c. 1463) shows Christ stepping out of his tomb with an almost military bearing, one foot on the edge, a banner in his hand, while soldiers sleep below. Aldous Huxley once called it the greatest painting in the world. El Greco's version goes vertical and mystical, Christ ascending through clouds in a blaze of colour.</p>
+      </div>
+    </div>
+
+    <!-- CONVERSION OF PAUL -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Conversion of Saint Paul</h3>
+        <span class="frame-meta">Acts 9:3&ndash;8 &bull; Caravaggio</span>
+        <p>Saul of Tarsus, a persecutor of Christians, is struck by a blinding light on the road to Damascus and hears the voice of Christ. He converts and becomes Paul, arguably the person most responsible for turning a Jewish sect into a world religion.</p>
+        <p>Caravaggio's version (1601) is the one that sticks with you. Paul lies flat on his back, arms spread, blinded by the light. His horse stands over him, filling the upper half of the canvas. The scale is human. The moment is intimate. There's no crowd, no angels, no spectacle. Just a man on the ground, changed forever.</p>
+      </div>
+    </div>
+
+  </div><!-- end gallery-wall -->
+  <div class="bench"></div>
+</section>
+
+<!-- ═══════════════ DIVIDER ═══════════════ -->
+<div class="wing-divider">
+  <div class="wing-divider-inner">
+    <div class="ornament-line"></div>
+  </div>
+</div>
+
+<!-- ═══════════════ ROOM 3: MYTHOLOGY ═══════════════ -->
+<section class="room room--myth" id="mythological">
+  <div class="room-header">
+    <span class="room-number">Room III &mdash; The Classical Wing</span>
+    <h2>Greek &amp; Roman Mythology</h2>
+    <div class="room-header-line"></div>
+  </div>
+
+  <div class="ovid-intro">
+    <p>Almost everything artists knew about Greek mythology came through a single book: Ovid's <em>Metamorphoses</em>. Written in Latin around 8 AD, it's a poem of about 250 stories, nearly all involving transformation. A woman becomes a tree. A boy becomes a flower. A hunter becomes a stag.</p>
+    <p>Renaissance artists could read Ovid because the Church had kept Latin alive. Once they started reading him, they didn't stop painting him for four hundred years. Titian, Rubens, Poussin, Bernini, Vel&aacute;zquez, Boucher, Waterhouse&hellip; the list of artists who built careers partly on Ovidian subjects is absurd.</p>
+  </div>
+
+  <div class="gallery-wall">
+
+    <!-- VENUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Birth of Venus</h3>
+        <span class="frame-meta">Aphrodite &bull; Botticelli, Titian, Cabanel, Manet</span>
+        <p>Venus, goddess of love and beauty, is born from the sea foam after the Titan Cronus castrates his father Uranus and throws the severed parts into the ocean.</p>
+        <p>Botticelli's <em>Birth of Venus</em> (c. 1485) is probably the painting most people can name if you say "Renaissance art." Venus stands on a scallop shell, blown to shore by the winds, her hair covering her body in a gesture borrowed from classical statues of the Venus Pudica. The painting was made for the Medici family in Florence, and it was a big deal at the time: a full-size painting of a nude pagan goddess, not a Bible scene, not a saint. It also confused Christian Europe a bit, this giant naked Venus hanging in a private villa.</p>
+        <p>Titian's <em>Venus of Urbino</em> (1538) and Cabanel's <em>Birth of Venus</em> (1863) kept the subject going for centuries. Manet's <em>Olympia</em> (1863) can be read as a direct challenge to all of them.</p>
+      </div>
+    </div>
+
+    <!-- PANDORA -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Pandora's Box</h3>
+        <span class="frame-meta">Hesiod &bull; Odilon Redon, David Medalla</span>
+        <p>Zeus creates Pandora, the first woman, as revenge against Prometheus for stealing fire from the gods and giving it to humanity. He gives her a box (or jar, depending on the translation) and tells her never to open it. She opens it. Out fly all the evils of the world: disease, death, suffering. Only hope remains inside.</p>
+        <p>Odilon Redon painted Pandora (c. 1914) as a nude woman surrounded by flowers, staring intently at the small box in her hands. He made the painting in the years before World War I, which gives the image a retrospective weight it wouldn't otherwise carry.</p>
+        <p>The Pandora story matters because it's the Greek equivalent of the Fall: the moment innocence is lost through curiosity, and the moment suffering enters the world.</p>
+      </div>
+    </div>
+
+    <!-- PROMETHEUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Prometheus</h3>
+        <span class="frame-meta">Greek myth &bull; Rubens &amp; Snyders, Titian</span>
+        <p>Prometheus, a Titan, steals fire from the gods and gives it to humanity. Zeus punishes him by chaining him to a rock where an eagle eats his liver every day. The liver grows back overnight. It happens again. Forever.</p>
+        <p>Rubens and Frans Snyders painted the scene together, Rubens handling the figure and Snyders painting the eagle. Their version, now in the Philadelphia Museum of Art, draws its composition from Titian's earlier painting of the giant Tityus being similarly tormented. Romantic era artists and writers couldn't get enough of Prometheus. He's the rebel who suffers for giving knowledge to humanity. Mary Shelley subtitled <em>Frankenstein</em> "The Modern Prometheus."</p>
+      </div>
+    </div>
+
+    <!-- APOLLO AND DAPHNE -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Apollo and Daphne</h3>
+        <span class="frame-meta">Ovid, Metamorphoses I &bull; Bernini</span>
+        <p>Apollo, struck by Cupid's arrow, falls obsessively in love with the nymph Daphne, who wants nothing to do with him. She runs. He chases. At the last moment, she prays to her father, a river god, to save her. He turns her into a laurel tree. Apollo, devastated, adopts the laurel as his sacred symbol.</p>
+        <p>Bernini's marble sculpture (1622&ndash;1625) in the Borghese Gallery captures the exact moment of transformation. Daphne's fingers are becoming leaves, her toes are becoming roots, and her face is frozen in a cry. Apollo's hand touches her waist just as she ceases to be human. It shouldn't be possible to make marble look like this.</p>
+        <p>The story appears in Book 1 of Ovid's <em>Metamorphoses</em>. It's about desire, pursuit, and the impossibility of possession. It also gave us the laurel wreath as a symbol of victory.</p>
+      </div>
+    </div>
+
+    <!-- NARCISSUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Narcissus and Echo</h3>
+        <span class="frame-meta">Ovid, Metamorphoses III &bull; Caravaggio</span>
+        <p>Narcissus is a beautiful young man who rejects everyone who loves him, including the nymph Echo, who wastes away until only her voice remains. One day, Narcissus sees his own reflection in a pool of water and falls in love with it. Unable to embrace the image, he dies by the water's edge. A flower grows in his place.</p>
+        <p>Caravaggio's <em>Narcissus</em> (c. 1597&ndash;1599) is spare and devastating. The boy kneels in darkness, locked in a circle with his own reflection, the two halves forming an almost perfect oval. There's nobody else in the painting. No Echo, no landscape, no gods. Just a person trapped by his own image. The painting raises obvious questions about art, vanity, and self-absorption that art critics have been chewing on ever since.</p>
+      </div>
+    </div>
+
+    <!-- LEDA -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Leda and the Swan</h3>
+        <span class="frame-meta">Greek myth &bull; Leonardo (lost), Michelangelo (lost), Rubens, Boucher</span>
+        <p>Zeus disguises himself as a swan and seduces (or assaults, depending on the version) Leda, Queen of Sparta. She later gives birth to Helen (who will cause the Trojan War) and the twins Castor and Pollux.</p>
+        <p>Leonardo da Vinci made a painting of this subject that is now lost. We only know it through his sketches and copies made by followers. Michelangelo also painted a version, also lost. Rubens, Boucher, Correggio, and many others kept the subject alive. The image of a nude woman embracing a swan gave artists a way to depict sexuality through mythological distance. It's one of those subjects that tells you as much about the culture that keeps painting it as about the myth itself.</p>
+      </div>
+    </div>
+
+    <!-- PERSEUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Perseus and Andromeda</h3>
+        <span class="frame-meta">Greek myth &bull; Titian, Rubens, Cellini, Canova, Caravaggio</span>
+        <p>Perseus, fresh from beheading the snake-haired Gorgon Medusa, flies past a cliff and sees the princess Andromeda chained to a rock as a sacrifice to a sea monster. He kills the monster and frees her. They marry.</p>
+        <p>The rescue scene is a classic art subject because it contains everything a painter needs: a hero, a monster, a nude woman in chains, and a dramatic seascape. Titian, Rubens, and Frederic Leighton all painted it. Cellini made a bronze sculpture of Perseus holding Medusa's head (1545&ndash;1554) that stands in the Loggia dei Lanzi in Florence.</p>
+        <p>Medusa herself became a separate art subject. Caravaggio painted her head on a round shield. Rubens painted it as a gory still life surrounded by snakes and insects.</p>
+      </div>
+    </div>
+
+    <!-- DIANA AND ACTAEON -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Diana and Actaeon</h3>
+        <span class="frame-meta">Ovid, Metamorphoses III &bull; Titian</span>
+        <p>Actaeon, a young hunter, stumbles upon the goddess Diana bathing naked in a forest spring. She's furious. She splashes him with water and turns him into a stag. His own hunting dogs chase him down and tear him apart.</p>
+        <p>Titian painted this (c. 1556&ndash;1559) as part of a series of paintings he called "poesie," visual poems based on Ovid. He made it for Philip II of Spain. The painting changed hands many times over the centuries and was jointly acquired by the National Gallery in London and the National Galleries of Scotland for &pound;50 million in 2009. The companion painting, <em>The Death of Actaeon</em>, shows the aftermath.</p>
+        <p>The story works in art because of the tension between seeing and being seen, between desire and punishment. Several art historians have written about it as a myth about the danger of the gaze, which is also what painting is about.</p>
+      </div>
+    </div>
+
+    <!-- ORPHEUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Orpheus and Eurydice</h3>
+        <span class="frame-meta">Ovid, Metamorphoses X &bull; Rubens, Poussin, Poynter</span>
+        <p>Orpheus, a musician so gifted that rocks and trees moved to hear him play, marries Eurydice. She dies from a snakebite. Orpheus descends to the underworld, plays his lyre for Hades and Persephone, and moves them to let Eurydice go. There's one condition: he must walk ahead and not look back at her until they reach the surface. Almost there, Orpheus looks back. Eurydice vanishes.</p>
+        <p>Rubens painted the scene (1636&ndash;38), showing the moment Orpheus turns around. The story keeps coming back because it hits you in multiple places at once: it's a love story, a grief story, and a story about an artist whose art can move the gods but can't save the one person he needs to save. That resonated with painters and poets for obvious reasons.</p>
+      </div>
+    </div>
+
+    <!-- ICARUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Fall of Icarus</h3>
+        <span class="frame-meta">Ovid, Metamorphoses VIII &bull; Bruegel, Matisse</span>
+        <p>Daedalus, master craftsman, builds wings of feathers and wax for himself and his son Icarus to escape imprisonment on the island of Crete. He warns Icarus not to fly too close to the sun. Icarus flies too close. The wax melts. He falls into the sea and drowns.</p>
+        <p>Pieter Bruegel the Elder's <em>Landscape with the Fall of Icarus</em> (c. 1555) is the one everyone remembers, and it's because of what he chose <em>not</em> to show. You almost miss Icarus. He's in the lower right corner, just a pair of legs disappearing into the water. The rest of the painting shows a farmer ploughing, a shepherd tending sheep, ships sailing on calm water. Nobody notices a boy falling from the sky. W.H. Auden wrote a famous poem about this painting, noting how suffering takes place while someone else is eating or opening a window.</p>
+      </div>
+    </div>
+
+    <!-- JUDGEMENT OF PARIS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Judgement of Paris</h3>
+        <span class="frame-meta">Greek myth &bull; Rubens, Cranach, Watteau, Renoir</span>
+        <p>Zeus asks the Trojan prince Paris to judge which of three goddesses is the most beautiful: Hera, Athena, or Aphrodite. Each tries to bribe him. Hera offers power. Athena offers wisdom. Aphrodite offers the most beautiful woman in the world, Helen of Sparta. Paris picks Aphrodite. Helen's abduction triggers the Trojan War.</p>
+        <p>Rubens painted this scene repeatedly, probably because it gave him an excuse to paint three nude goddesses standing side by side. Cranach, Watteau, and Renoir also took it on. The story packs a beauty contest, a bribe, and a ten-year war into a single scene.</p>
+      </div>
+    </div>
+
+    <!-- TROJAN WAR -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Trojan War</h3>
+        <span class="frame-meta">Homer, Iliad &amp; Odyssey &bull; Rubens, Titian, David</span>
+        <p>The ten-year siege of Troy, sparked by Paris's abduction of Helen, gave artists an enormous cast of characters: Achilles, the nearly invincible warrior with his vulnerable heel; Hector, Troy's greatest defender; Odysseus, the strategist; Ajax, the stubborn fighter. The war ends with the wooden horse trick and the burning of Troy.</p>
+        <p>Scenes from the <em>Iliad</em> and <em>Odyssey</em> were standard educated knowledge for centuries. Rubens painted <em>Achilles Among the Daughters of Lycomedes</em> and <em>Briseis Given Back to Achilles</em>. Jacques-Louis David's <em>The Anger of Achilles</em> captures the political rage of the story. Achilles' grief over Patroclus has been painted and sculpted since antiquity and has been reread in recent decades through the lens of their possible romantic relationship.</p>
+      </div>
+    </div>
+
+    <!-- EROS AND PSYCHE -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Eros and Psyche</h3>
+        <span class="frame-meta">Apuleius &bull; Canova</span>
+        <p>Psyche is a mortal woman so beautiful that Venus grows jealous and sends her son Eros (Cupid) to make Psyche fall in love with a monster. Instead, Eros falls in love with Psyche himself. He visits her only at night and forbids her from seeing his face. She lights a lamp while he sleeps. A drop of hot oil wakes him. He vanishes. She must perform impossible tasks set by Venus before she can be reunited with him.</p>
+        <p>Canova's <em>Psyche Revived by Cupid's Kiss</em> (1787&ndash;1793), now in the Louvre, shows the moment of reunion, with Cupid lifting Psyche's limp body and leaning in to kiss her. If you've ever seen a couple pose for a photo mimicking a classical sculpture, it's probably this one. The X-shaped composition of their bodies, the spread of Cupid's wings, and the delicacy of their embrace have been copied and referenced endlessly.</p>
+      </div>
+    </div>
+
+    <!-- PYGMALION -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Pygmalion and Galatea</h3>
+        <span class="frame-meta">Ovid, Metamorphoses X &bull; G&eacute;r&ocirc;me</span>
+        <p>Pygmalion is a sculptor who finds all real women repulsive. He carves an ivory woman so beautiful that he falls in love with her. He prays to Aphrodite, and the statue comes to life.</p>
+        <p>Jean-L&eacute;on G&eacute;r&ocirc;me's painting (1890) captures the exact moment Galatea transforms from marble to flesh, her upper body warm and alive while her feet are still stone. The myth is about the power of art to create life, which made it irresistible to artists. It's also, less comfortably, about a man who prefers an idealised creation to a real woman. George Bernard Shaw based his play <em>Pygmalion</em> (later adapted as <em>My Fair Lady</em>) on the same concept.</p>
+      </div>
+    </div>
+
+    <!-- PERSEPHONE -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Rape of Persephone</h3>
+        <span class="frame-meta">Greek myth &bull; Bernini</span>
+        <p>Hades, god of the underworld, abducts Persephone, daughter of the harvest goddess Demeter. Demeter's grief causes the crops to die. A deal is struck: Persephone spends half the year underground (winter) and half above (summer).</p>
+        <p>Bernini's <em>Rape of Proserpina</em> (1621&ndash;1622) in the Borghese Gallery does something with marble that shouldn't work. Hades' fingers dig into Persephone's thigh, and the marble dimples like real flesh. She pushes against his face with her hand. The physical struggle is frozen in stone. You can't look away from it.</p>
+      </div>
+    </div>
+
+    <!-- BACCHUS -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">Bacchus</h3>
+        <span class="frame-meta">Dionysus &bull; Caravaggio, Titian</span>
+        <p>The god of wine, ecstasy, and theatre. Son of Zeus and the mortal Semele. Associated with madness, liberation, and the blurring of civilised boundaries.</p>
+        <p>Caravaggio's early <em>Bacchus</em> (c. 1595) shows the god as a young man with a slightly overripe face, holding out a glass of wine to the viewer. He looks like he's had a long night. It's ambiguous whether the offered glass is welcoming or threatening. Titian's <em>Bacchus and Ariadne</em> (1520&ndash;23) shows Bacchus leaping from his chariot in the moment he falls in love with Ariadne on the island of Naxos. The scene is chaotic, joyful, and slightly unhinged, which is appropriate for the god of wine.</p>
+      </div>
+    </div>
+
+    <!-- THE MUSES -->
+    <div class="frame-container">
+      <div class="spotlight"></div>
+      <div class="hanging-wire"><svg viewBox="0 0 80 28"><path d="M0,0 Q40,32 80,0" fill="none" stroke="oklch(0.45 0.03 80)" stroke-width="0.8"/></svg></div>
+      <div class="frame">
+        <div class="frame-bottom-ornaments"></div>
+        <h3 class="frame-title">The Muses</h3>
+        <span class="frame-meta">Greek myth &bull; Raphael</span>
+        <p>Nine daughters of Zeus, each presiding over a different art form: Clio (history), Calliope (epic poetry), Melpomene (tragedy), Thalia (comedy), Terpsichore (dance), Erato (love poetry), Euterpe (music), Polyhymnia (sacred poetry), and Urania (astronomy).</p>
+        <p>They appear in paintings from antiquity through to the nineteenth century. Raphael painted <em>Parnassus</em> (1509&ndash;11) in the Vatican, showing Apollo surrounded by the Muses. The word "museum" comes from "mouseion," a temple to the Muses. So does the word "music."</p>
+      </div>
+    </div>
+
+  </div><!-- end gallery-wall -->
+  <div class="bench"></div>
+</section>
+
+<!-- ═══════════════ ROOM 4: CODA ═══════════════ -->
+<section class="room room--coda" id="coda">
+  <div class="room-header">
+    <span class="room-number">Room IV</span>
+    <h2>A Few Things Worth Noting</h2>
+    <div class="room-header-line"></div>
+  </div>
+  <div class="coda-text">
+    <p>These two sets of stories, biblical and mythological, were not entirely separate in the minds of the artists who painted them. Medieval theologians had already developed "typology," a system for reading Old Testament stories as prefigurations of New Testament events. Abraham's near-sacrifice of Isaac prefigures God's sacrifice of Christ. Jonah's three days in the whale prefigures the three days between crucifixion and resurrection. Artists were hired to teach these pairings to illiterate audiences.</p>
+    <p>During the Renaissance, when classical mythology came roaring back, it didn't replace Christian subjects. It joined them. A single patron might commission a crucifixion for the chapel and a Venus for the bedroom. Titian painted both. Michelangelo sculpted both David and the Piet&agrave;. The two traditions were understood as complementary. Different frameworks, same preoccupations: what does it mean to suffer, to desire, to have a body that ages and dies.</p>
+    <p>One last thing. Ovid's <em>Metamorphoses</em> is worth reading on its own. Not because you need to study it before visiting a gallery, but because the stories are genuinely good. They're funny and violent and sad and weird. A woman turns into a spider. A man's ears become those of a donkey. A boy falls in love with his own reflection and dies. These stories have survived for two thousand years because they keep meaning something new to each generation that picks them up. The paintings are just the most obvious proof. But start with the stories, and the paintings open up.</p>
+  </div>
+  <div class="bench"></div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="gallery-footer">
+  <p>The Stories Behind the Art &mdash; A Gallery Guide</p>
+</footer>
+
+<script>
+// Intersection Observer for scroll-reveal frames
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.frame-container').forEach(el => observer.observe(el));
+
+// Side nav active state
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.gallery-nav a');
+
+const navObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, { threshold: 0.15 });
+
+sections.forEach(section => navObserver.observe(section));
+</script>
+
+</body>
+</html>
